@@ -1,11 +1,13 @@
 # Void
 
-**Paste this to your coding agent:**
+**Tell your agent**
 
 ```
-Add the Herdr layout from https://github.com/jonasproch/herdr-void and switch to it.
+Read ~/.config/herdr-app/AGENTS.md, then add this layout: https://github.com/jonasproch/herdr-void/tree/main
 Also install its Claude Code theme (claude-code/themes/void.json) and turn it on.
 ```
+
+[Read the recipe](RECIPE.md)
 
 A black, monochrome "ground station" layout for the [Herdr](https://herdr.dev) app.
 A starfield with a wireframe planet shows through every terminal. Each pane
